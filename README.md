@@ -1,0 +1,2 @@
+# oshimatech-blog
+oshimatechのブログです
